@@ -110,6 +110,9 @@ export default defineBranding({
     css: ['assets/css/theme.css', 'assets/css/branding.css'],
     html,
     favicon: 'assets/favicon.ico',
+    // The square raster icon: apple-touch-icon (iOS home screen) + PWA install icon. Unset, both fall
+    // back to the framework's own file — the vanilla ocelot — on this fully branded instance.
+    icon: 'assets/icon.png',
   },
   // Brand string overrides, merged over the base i18n at runtime.
   locales: {
