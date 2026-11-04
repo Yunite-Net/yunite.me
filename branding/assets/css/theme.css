@@ -40,4 +40,9 @@
   --chat-message-checkmark-seen: var(--color-secondary);
   --chat-room-color-counter-badge: var(--color-primary);
   --chat-room-background-counter-badge: var(--color-secondary);
+  /* Info toasts: the framework's blue is --color-secondary, i.e. yunite's lime — unreadable as
+     an info colour. Pinned back to the vanilla blue. Was two !important declarations on
+     .iziToast-color-blue; assets/css/toast.css reads this token itself. */
+  --color-toast-blue: rgb(0, 142, 230);
+  --color-footer-background: var(--color-secondary);
 }
