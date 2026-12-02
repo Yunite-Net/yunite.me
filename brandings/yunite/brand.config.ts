@@ -55,6 +55,11 @@ export default defineBranding({
     applicationDescription: 'yunite.me – Vernetzungsportal für selbstbestimmte und freie Menschen',
     organizationName: 'yunite – Verein für Vernetzung und Kooperation',
     organizationJurisdiction: 'Switzerland',
+    // Link previews (Discord, WhatsApp, …) render no SVG, so the squared logo cannot stand in: without
+    // a raster image of its own the preview shows the framework's ocelot. Rendered from
+    // assets/logo-squared.svg at 1200x1200 on white (transparency turns black in some previews).
+    ogImage: 'assets/og-image.png',
+    ogImageAlt: 'yunite.me Logo',
   },
   group: {
     descriptionMinLength: 10,
