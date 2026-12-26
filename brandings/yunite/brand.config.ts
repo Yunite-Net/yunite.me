@@ -73,7 +73,7 @@ export default defineBranding({
   // assets folder.
   theme: {
     colorScheme: 'light dark',
-    // The e-mails stay light.
+    // The e-mails stay light. Needs an Ocelot release with `theme.emailColorScheme`.
     emailColorScheme: 'light',
   },
   logos: {
