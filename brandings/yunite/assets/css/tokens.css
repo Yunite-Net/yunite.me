@@ -1,0 +1,43 @@
+/*
+ * Framework tokens of this brand — checked by the build against the framework's token list (`assets.tokens`).
+ * Fonts, variables of its own and anything else are in theme.css.
+ */
+
+:root {
+  --color-primary: rgb(110, 139, 135);
+  --color-primary-hover: rgb(161, 179, 177);
+  --color-primary-active: rgb(81, 99, 97);
+  --color-primary-contrast: rgb(241, 248, 243);
+  /* The light tint of the primary. The framework's chat colours (own message, active room) take it in
+     the light theme and mix the primary into the dark ground in the dark theme, so they need no
+     value of their own here. */
+  --color-primary-light: color-mix(in srgb, var(--color-primary), white 35%);
+  /* The lime is strong on the dark ground: there it is mixed with the ground (80 % lime). */
+  --color-secondary: light-dark(rgb(166, 255, 0), color-mix(in srgb, rgb(166, 255, 0) 80%, var(--background-color-base)));
+  --color-secondary-hover: light-dark(rgb(188, 255, 130), color-mix(in srgb, rgb(188, 255, 130) 80%, var(--background-color-base)));
+  --color-secondary-active: light-dark(rgb(140, 217, 0), color-mix(in srgb, rgb(140, 217, 0) 80%, var(--background-color-base)));
+  --color-secondary-contrast: rgb(241, 255, 225);
+  --font-family-heading: 'Overpass', Helvetica, Arial, sans-serif;
+  --font-family-text: 'Overpass', Helvetica, Arial, sans-serif;
+  /* Former _branding.scss token reassignments (header/footer/donation/chat) — derive from the */
+  /* brand base so they stay consistent. Footer/locale-menu are handled by branding.css rules. */
+  --color-header-background: var(--color-primary);
+  --color-donation-bar: var(--color-secondary);
+  --color-toast-green: var(--color-primary);
+  --chat-new-message-color: rgb(188, 255, 130);
+  --chat-message-checkmark: rgb(250, 249, 250);
+  --chat-message-checkmark-seen: var(--color-secondary);
+  --chat-room-color-counter-badge: var(--color-primary);
+  --chat-room-background-counter-badge: var(--color-secondary);
+  /* Info toasts: the framework's blue is --color-secondary, i.e. yunite's lime — unreadable as
+     an info colour. Pinned back to the vanilla blue. Was two !important declarations on
+     .iziToast-color-blue; assets/css/toast.css reads this token itself. */
+  --color-toast-blue: rgb(0, 142, 230);
+  --color-footer-background: var(--color-secondary);
+  /* Own chat message and active room: in the dark theme the ground mixed with the primary, which is
+     greener here by a share of the lime (framework: primary only). */
+  --chat-message-bg-me: light-dark(var(--color-primary-light), color-mix(in srgb, var(--background-color-base) 70%, color-mix(in srgb, var(--color-primary) 75%, var(--color-secondary))));
+  --chat-sidemenu-background-active: var(--chat-message-bg-me);
+  /* The footer is dimmed in the dark theme, so its text is darkened to match (50 % primary, rest black). */
+  --color-footer-link: light-dark(var(--color-primary), color-mix(in srgb, var(--color-primary) 50%, black));
+}
