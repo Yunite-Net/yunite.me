@@ -38,10 +38,13 @@
   color: var(--color-primary);
 }
 
-.avatar-menu .avatar-image {
+/* Each avatar rule twice: .avatar-image up to ocelot 3.22, .os-avatar from the version after it */
+.avatar-menu .avatar-image,
+.avatar-menu .os-avatar {
   color: var(--color-primary);
 }
-.avatar-image .initials {
+.avatar-image .initials,
+.os-avatar .os-avatar__initials {
   color: var(--color-primary);
 }
 
