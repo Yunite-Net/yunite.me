@@ -72,6 +72,9 @@ export default defineBranding({
   // brandable SCSS tokens read var(--…). The Overpass font is loaded via @font-face from the served
   // assets folder.
   theme: {
+    colorScheme: 'light dark',
+    // The e-mails stay light. Needs an Ocelot release with `theme.emailColorScheme`.
+    emailColorScheme: 'light',
   },
   logos: {
     headerPath: 'assets/logo-horizontal.svg',
@@ -81,6 +84,16 @@ export default defineBranding({
     welcomePath: 'assets/logo-squared.svg',
     logoutPath: 'assets/logo-squared.svg',
     passwordResetPath: 'assets/logo-squared.svg',
+    // The dark theme: the lime of the logos mixed 90 % into the dark ground.
+    light: {},
+    dark: {
+      headerPath: 'assets/logo-horizontal-dark.svg',
+      headerMobilePath: 'assets/logo-horizontal-dark.svg',
+      signupPath: 'assets/logo-squared-dark.svg',
+      welcomePath: 'assets/logo-squared-dark.svg',
+      logoutPath: 'assets/logo-squared-dark.svg',
+      passwordResetPath: 'assets/logo-squared-dark.svg',
+    },
   },
   // Custom header navigation (labels resolved from the brand locale overrides below).
   headerMenu: {
@@ -112,6 +125,7 @@ export default defineBranding({
   },
   assets: {
     // Custom style overrides (formerly the raw CSS in _branding.scss), served + injected at runtime.
+    tokens: 'assets/css/tokens.css',
     css: ['assets/css/theme.css', 'assets/css/branding.css'],
     html,
     favicon: 'assets/favicon.ico',
