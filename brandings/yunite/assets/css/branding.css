@@ -64,11 +64,6 @@ span.slug {
   font-weight: 300;
 }
 
-/* active tab border bottom color */
-div.tab-navigation li.Tabs__tab {
-  border-bottom-color: var(--color-primary);
-}
-
 /* color of active filter tags in post teaser */
 span.category-tag.filterActive {
   background-color: var(--color-primary);
